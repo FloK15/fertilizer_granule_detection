@@ -1,0 +1,10 @@
+# Reproducible YOLO dataset config
+path: data
+train: splits/train.txt
+val: splits/val.txt
+test: splits/test.txt
+
+names:
+  0: white
+  1: red
+  2: brown
