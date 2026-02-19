@@ -1,8 +1,8 @@
 # Reproducible YOLO dataset config
-path: data
-train: splits/train.txt
-val: splits/val.txt
-test: splits/test.txt
+path: .
+train: data/splits/train.txt
+val: data/splits/val.txt
+test: data/splits/test.txt
 
 names:
   0: white

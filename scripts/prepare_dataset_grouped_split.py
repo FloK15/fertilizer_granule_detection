@@ -116,7 +116,8 @@ def main():
             out_img = copy_pair(img, lbl, out_images, out_labels, new_stem)
 
             # YOLO split files referenzieren Bildpfade relativ zu "path: data"
-            rels.append(str(Path("dataset/images") / out_img.name))
+            rels.append((Path("data") / "dataset" / "images" / out_img.name).as_posix())
+
 
         group_to_rel_imagepaths[gkey] = rels
 
@@ -155,10 +156,10 @@ def main():
     # 5) dataset.yaml schreiben (Klassen bitte an dein finales Schema anpassen!)
     # Du hattest: 0=white, 1=red, 2=brown
     yaml = """# Reproducible YOLO dataset config
-path: data
-train: splits/train.txt
-val: splits/val.txt
-test: splits/test.txt
+path: .
+train: data/splits/train.txt
+val: data/splits/val.txt
+test: data/splits/test.txt
 
 names:
   0: white
