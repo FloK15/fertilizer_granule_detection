@@ -1,0 +1,14 @@
+# Baseline Training – RTX 3090
+model: yolov8s.pt
+data: data/dataset.yaml
+
+# Training settings
+epochs: 100
+imgsz: 320
+batch: 64
+seed: 42
+device: 0
+
+# Logging
+project: runs
+name: baseline_3090_y8s
