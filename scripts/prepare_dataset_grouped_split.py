@@ -8,7 +8,7 @@ random.seed(SEED)
 
 # Ordner mit images und labels
 SOURCES = [
-    {"code": "ALL", "images": r"E:\Masterarbeit\dataset\images", "labels": r"E:\Masterarbeit\dataset\labels"},
+    {"code": "ALL", "images": r"D:\Masterarbeit\dataset\images", "labels": r"D:\Masterarbeit\dataset\labels"},
 ]
 
 # Split-Anteile

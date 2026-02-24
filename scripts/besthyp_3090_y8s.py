@@ -16,7 +16,7 @@ def main():
         seed=42,
         device=0,
         project="runs",
-        name="final_3090_y8s_416_besthyp",
+        name="besthyp_3090_y8s_dataset_v2",
         **hyp
     )
 

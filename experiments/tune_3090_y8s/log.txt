@@ -1,0 +1,32 @@
+[34m[1mTuner: [0m60/60 iterations complete  (316930.93s)
+[34m[1mTuner: [0mResults saved to [1mC:\Users\digi\fertilizer_granule_detection\runs\detect\runs\tune_3090_y8s[0m
+[34m[1mTuner: [0mBest fitness=0.53669 observed at iteration 43
+[34m[1mTuner: [0mBest fitness metrics are {'metrics/precision(B)': 0.79863, 'metrics/recall(B)': 0.79832, 'metrics/mAP50(B)': 0.8656, 'metrics/mAP50-95(B)': 0.53669, 'val/box_loss': 0.90717, 'val/cls_loss': 0.54957, 'val/dfl_loss': 1.1829, 'fitness': 0.53669}
+[34m[1mTuner: [0mBest fitness model is C:\Users\digi\fertilizer_granule_detection\runs\detect\runs\train2
+Printing '[1m[30mC:\Users\digi\fertilizer_granule_detection\runs\detect\runs\tune_3090_y8s\best_hyperparameters.yaml[0m'
+
+lr0: 0.00294
+lrf: 0.01502
+momentum: 0.78931
+weight_decay: 0.00047
+warmup_epochs: 4.95774
+warmup_momentum: 0.95
+box: 5.20435
+cls: 0.41908
+dfl: 2.06519
+hsv_h: 0.0
+hsv_s: 0.57987
+hsv_v: 0.28294
+degrees: 0.00158
+translate: 0.17223
+scale: 0.53087
+shear: 0.0
+perspective: 0.0
+flipud: 0.01362
+fliplr: 0.42237
+bgr: 0.00107
+mosaic: 0.83325
+mixup: 0.00046
+cutmix: 0.00712
+copy_paste: 0.00869
+close_mosaic: 6
