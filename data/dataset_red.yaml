@@ -1,0 +1,10 @@
+# Auto-generated class-specific dataset
+path: data/dataset_red
+
+train: data/splits_class/train_red.txt
+val: data/splits_class/val_red.txt
+test: data/splits_class/test_red.txt
+
+nc: 1
+names:
+  0: red

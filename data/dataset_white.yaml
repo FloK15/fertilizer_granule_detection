@@ -1,0 +1,10 @@
+# Auto-generated class-specific dataset
+path: data/dataset_white
+
+train: data/splits_class/train_white.txt
+val: data/splits_class/val_white.txt
+test: data/splits_class/test_white.txt
+
+nc: 1
+names:
+  0: white
