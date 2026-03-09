@@ -13,7 +13,7 @@ model.tune(
     seed=42,
     device=0,
     project="runs",
-    name="tune_3090_y8s",
+    name="tune_3090_y8s_dataset_v2",
     # Optional: wenn es unterbrochen wird,mit resume=True fortsetzen
     resume=False,
 )

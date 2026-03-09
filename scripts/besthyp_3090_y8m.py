@@ -3,7 +3,7 @@ import yaml
 
 def main():
     # Load tuned hyperparameters (from your YOLOv8s tuning)
-    with open("configs/tune_3090_y8s/best_hyperparameters.yaml", "r") as f:
+    with open("configs/tune_3090_y8s_dataset_v2/best_hyperparameters.yaml", "r") as f:
         hyp = yaml.safe_load(f)
 
     # YOLOv8m model
@@ -18,7 +18,7 @@ def main():
         seed=42,
         device=0,
         project="runs",
-        name="besthyp_3090_y8m",
+        name="besthyp_dataset_v2_3090_y8m",
         **hyp
     )
 
