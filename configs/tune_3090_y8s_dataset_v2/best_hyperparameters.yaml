@@ -1,0 +1,30 @@
+# 60/60 iterations complete ✅ (195829.35s)
+# Results saved to C:\Users\digi\fertilizer_granule_detection\runs\detect\runs\tune_3090_y8s_dataset_v2
+# Best fitness=0.53538 observed at iteration 51
+# Best fitness metrics are {'metrics/precision(B)': 0.84796, 'metrics/recall(B)': 0.78167, 'metrics/mAP50(B)': 0.8696, 'metrics/mAP50-95(B)': 0.53538, 'val/box_loss': 1.1772, 'val/cls_loss': 0.78803, 'val/dfl_loss': 0.46859, 'fitness': 0.53538}
+# Best fitness model is C:\Users\digi\fertilizer_granule_detection\runs\detect\runs\train15
+lr0: 0.00955
+lrf: 0.02345
+momentum: 0.97522
+weight_decay: 1.0e-05
+warmup_epochs: 3.99978
+warmup_momentum: 0.71515
+box: 6.73023
+cls: 0.60996
+dfl: 0.81535
+hsv_h: 0.00357
+hsv_s: 0.49586
+hsv_v: 0.33572
+degrees: 0.00155
+translate: 0.14173
+scale: 0.76777
+shear: 0.03279
+perspective: 0.0
+flipud: 0.00784
+fliplr: 0.35363
+bgr: 0.01541
+mosaic: 0.99256
+mixup: 0.00014
+cutmix: 0.00104
+copy_paste: 0.00595
+close_mosaic: 8
