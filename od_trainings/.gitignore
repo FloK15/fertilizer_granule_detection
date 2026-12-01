@@ -1,0 +1,6 @@
+data/dataset/images/
+data/dataset/labels/
+runs/
+*.pt
+__pycache__/
+

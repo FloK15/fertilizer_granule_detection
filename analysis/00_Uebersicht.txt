@@ -1,0 +1,18 @@
+Statistische Auswertung der Masterarbeit (R 4.5.1)
+
+Arbeitsverzeichnis: Hauptordner des Repositorys (fertilizer_granule_detection.Rproj)
+Eingabe: data/results/   Ausgabe: output/tables/, output/figures/
+Reihenfolge = Ausfuehrungsreihenfolge
+
+Skript                                     Inhalt                                                         Arbeit
+-----------------------------------------------------------------------------------------------------------------------------
+01_Uebereinstimmung_Kennzahlen.R           Bias, LoA, MAE, RMSE, CCC je Verfahren und Versuch             Tabelle 10
+02_Detektionsleistung.R                    Precision, Recall, F1, Miss Rate je Versuch                    Tabellen 3-8
+03_Plot_Detektionsleistung_Ablationen.R    F1 ueber die drei Aufnahmebedingungen                          Abb. 55
+04_Plot_Bias_LoA_Anzahl.R                  Bias und 95-%-LoA, Kornanzahl                                  Abb. 56
+05_Plot_CCC_Heatmap.R                      CCC je Verfahren und Versuch                                   Abb. 57
+06_Validierung_Kugelmodell_Test.R          Kugelmodell, Wilcoxon-Test OD vs. CV (benoetigt 01 und 02)     Tabelle 12, Tabelle 15
+07_Querverteilung_VK.R                     VK nach EN 13739-2, zertifizierbare Arbeitsbreite              Tabellen 13, 14
+08_Plot_Querprofil.R                       Querprofile der Masse                                          Abb. 58
+09_Plot_Querverteilung_VK_Sweep.R          VK ueber modellierte Arbeitsbreiten                            Abb. 59
+10_Plot_Zertifizierbare_Arbeitsbreite.R    Zertifizierbare Arbeitsbreite                                  Abb. 60

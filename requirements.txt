@@ -1,0 +1,7 @@
+# Abbildungsskripte in figures/ und Mattenzaehlung in mat_counting/ (Python 3.10+)
+numpy
+pandas
+matplotlib
+scipy
+pillow
+opencv-python
