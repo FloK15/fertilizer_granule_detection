@@ -1,5 +1,7 @@
 # Fertilizer Granule Detection
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24731395.svg)](https://doi.org/10.5281/zenodo.24731395)
+
 Code und Auswertungsdaten zur Masterarbeit
 
 **„Automatisierte Detektion von Mineraldüngerkörnern mittels bildbasierter Verfahren im Vergleich zu manuellen Referenzmethoden“**
@@ -74,4 +76,18 @@ Der Code steht unter der MIT-Lizenz (siehe `LICENSE`). Das YOLOv8-Training nutzt
 
 ## Zitieren
 
-Bitte die Masterarbeit zitieren. Die DOI dieses Repositorys folgt über Zenodo.
+Code und Modell (Version 1.0):
+
+> Köck, F. (2026). *fertilizer_granule_detection: Code und Modell zur Masterarbeit* (Version 1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24731395
+
+```bibtex
+@software{koeck_2026_fertilizer,
+  author    = {Köck, Florian},
+  title     = {fertilizer\_granule\_detection: Code und Modell zur Masterarbeit},
+  year      = {2026},
+  version   = {v1.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24731395},
+  url       = {https://doi.org/10.5281/zenodo.24731395}
+}
+```
