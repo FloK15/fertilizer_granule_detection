@@ -22,7 +22,7 @@ arbeitsbreiten_m <- seq(6, 36, by = 3)
 versuch_nr <- setNames(1:5, paste0("Versuch", 1:5))
 
 betrieb <- tribble(
-  ~Versuch,   ~Arbeitsbreite_soll_m, ~Grenzstreuen,
+  ~Versuch,   ~Arbeitsbreite_soll_m, ~Randstreuen,
   "Versuch3",  12,                    "nein",
   "Versuch1",  21,                    "nein",
   "Versuch4",  15,                    "links",
@@ -31,7 +31,7 @@ betrieb <- tribble(
 ) %>%
   mutate(
     VersuchNr = versuch_nr[Versuch],
-    VersuchLabel = ifelse(Grenzstreuen != "nein", paste0(VersuchNr, "*"), as.character(VersuchNr)),
+    VersuchLabel = ifelse(Randstreuen != "nein", paste0(VersuchNr, "*"), as.character(VersuchNr)),
     VersuchLabel = factor(VersuchLabel, levels = VersuchLabel[order(VersuchNr)])
   )
 
@@ -113,7 +113,7 @@ p <- ggplot(plot_dat, aes(x = VersuchLabel, y = zert_Breite_m, fill = Methode)) 
     title = "Zertifizierbare Arbeitsbreite je Versuch und Verfahren",
     subtitle = "(Schale, Gewichtsbasis; grüne Linie = Sollbreite)",
     x = NULL, y = "Zertifizierbare Arbeitsbreite (m)", fill = NULL,
-    caption = "* Versuch 4: Grenzstreuen links -> Zertifizierung methodisch ungültig"
+    caption = "* Versuch 4: Randstreuen links → Zertifizierung methodisch ungültig"
   ) +
   theme_bw(base_size = 12) +
   theme(

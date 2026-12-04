@@ -22,7 +22,7 @@ arbeitsbreiten_m <- seq(6, 36, by = 3)
 versuch_nr <- setNames(1:5, paste0("Versuch", 1:5))
 
 betrieb <- tribble(
-  ~Versuch,   ~Arbeitsbreite_soll_m, ~Grenzstreuen,
+  ~Versuch,   ~Arbeitsbreite_soll_m, ~Randstreuen,
   "Versuch3",  12,                    "nein",
   "Versuch1",  21,                    "nein",
   "Versuch2",  15,                    "nein",
@@ -31,7 +31,7 @@ betrieb <- tribble(
 ) %>%
   mutate(
     VersuchNr = versuch_nr[Versuch],
-    FacetLabel = ifelse(Grenzstreuen != "nein", paste0(VersuchNr, "*"), as.character(VersuchNr)),
+    FacetLabel = ifelse(Randstreuen != "nein", paste0(VersuchNr, "*"), as.character(VersuchNr)),
     FacetLabel = factor(FacetLabel, levels = FacetLabel[order(VersuchNr)])
   )
 

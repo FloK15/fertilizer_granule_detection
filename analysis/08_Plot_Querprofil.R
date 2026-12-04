@@ -20,7 +20,7 @@ tray_spacing_m <- 3
 versuch_nr     <- setNames(1:5, paste0("Versuch", 1:5))
 
 betrieb <- tribble(
-  ~Versuch,   ~Grenzstreuen,
+  ~Versuch,   ~Randstreuen,
   "Versuch3",  "nein",
   "Versuch1",  "nein",
   "Versuch2",  "nein",
@@ -28,7 +28,7 @@ betrieb <- tribble(
   "Versuch5",  "nein"
 ) %>%
   mutate(VersuchNr  = versuch_nr[Versuch],
-         FacetLabel = ifelse(Grenzstreuen != "nein", paste0(VersuchNr, "*"), as.character(VersuchNr)),
+         FacetLabel = ifelse(Randstreuen != "nein", paste0(VersuchNr, "*"), as.character(VersuchNr)),
          FacetLabel = factor(FacetLabel, levels = FacetLabel[order(VersuchNr)]))
 
 daten <- map_dfr(versuche, function(v) {

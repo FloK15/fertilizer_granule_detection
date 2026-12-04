@@ -18,7 +18,7 @@
 #
 # BENENNUNG: "VK" = Variationskoeffizient. "CV" = Computer-Vision-Bildpipeline.
 #
-# GRENZSTREUEN (Versuch 4, links): asymmetrisch -> symmetrisches Overlap-Modell
+# RANDSTREUEN (Versuch 4, links): asymmetrisch -> symmetrisches Overlap-Modell
 # NICHT gueltig. Nur relativer Methodenvergleich; Zertifizierung ausgeschlossen.
 #
 # LIMITIERUNG: 3-m-Raster -> Arbeitsbreiten nur in 3-m-Schritten (ohne
@@ -41,7 +41,7 @@ tray_spacing_m   <- 3
 arbeitsbreiten_m <- seq(6, 36, by = 3)
 
 betrieb <- tribble(
-  ~Versuch,   ~Arbeitsbreite_soll_m, ~Grenzstreuen,
+  ~Versuch,   ~Arbeitsbreite_soll_m, ~Randstreuen,
   "Versuch3",  12,                    "nein",
   "Versuch1",  21,                    "nein",
   "Versuch2",  15,                    "nein",
@@ -105,14 +105,14 @@ vk_soll <- vk_summary %>%
   inner_join(betrieb, by = "Versuch") %>%
   filter(Arbeitsbreite_m == Arbeitsbreite_soll_m) %>%
   left_join(vk_rep, by = c("Versuch","Methode","Parameter","Arbeitsbreite_m")) %>%
-  select(Versuch, Grenzstreuen, Arbeitsbreite_soll_m, Methode, Parameter, VK, VK_rep_sd)
+  select(Versuch, Randstreuen, Arbeitsbreite_soll_m, Methode, Parameter, VK, VK_rep_sd)
 
 write_csv2(vk_soll, paste0(out_tab, "07_VK_bei_Sollbreite.csv"))
 
 vk_soll_wide <- vk_soll %>%
   filter(Parameter == "Gewicht",
          Methode %in% c("SchaleGT","SchaleCV","SchaleOD")) %>%
-  select(Versuch, Grenzstreuen, Arbeitsbreite_soll_m, Methode, VK) %>%
+  select(Versuch, Randstreuen, Arbeitsbreite_soll_m, Methode, VK) %>%
   pivot_wider(names_from = Methode, values_from = VK) %>%
   mutate(dVK_CV = SchaleCV - SchaleGT,
          dVK_OD = SchaleOD - SchaleGT)
@@ -129,8 +129,8 @@ zert_breite <- vk_summary %>%
       if (any(d)) max(Arbeitsbreite_m[d]) else NA_real_
     }, .groups = "drop") %>%
   left_join(betrieb, by = "Versuch") %>%
-  mutate(Hinweis = if_else(Grenzstreuen != "nein",
-    "Grenzstreuen: asymmetrisch -> Overlap-Zertifizierung NICHT gueltig", ""))
+  mutate(Hinweis = if_else(Randstreuen != "nein",
+    "Randstreuen: asymmetrisch -> Overlap-Zertifizierung NICHT gueltig", ""))
 
 write_csv2(zert_breite, paste0(out_tab, "07_Zertifizierbare_Arbeitsbreite.csv"))
 
